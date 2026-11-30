@@ -10,6 +10,7 @@ except ImportError:
 BITRIX_WEBHOOK_URL = os.environ.get(
     "BITRIX_WEBHOOK_URL", 
     "https://atcalsas.bitrix24.es/rest/16923/4ok6en5oci18aefb/"
+
 )
 
 # Dominio base de Bitrix para enlaces directos
